@@ -80,7 +80,7 @@ Every turn functions as a spatial micro-puzzle:
 
 A player wins immediately upon achieving either of two victory conditions:
 
-1. **Infiltration Victory:** End a turn with **2 friendly pieces** occupying tiles inside the opponent's 3-tile Target Zone.
+1. **Infiltration Victory:** End a turn with **2 friendly pieces** occupying tiles inside the opponent's 5-tile Target Zone.
 
 2. **Elimination Victory:** Destroy **4 enemy pieces**, leaving the opponent with only 1 unit remaining (making a 2-piece Infiltration Victory mathematically impossible).
 
@@ -112,7 +112,7 @@ A player wins immediately upon achieving either of two victory conditions:
 
 * **Forced Retreat (Yielding):** The *only* way a piece moves backward is when it is the defender in a Coin Contest and chooses to **Yield**, pushing it 1 tile straight back toward its own home row.
 
-* **Target Zone Locking:** Once a piece enters any of the 3 Target Zone tiles on the opponent's back row, it becomes **locked** (`isLockedInTarget = true`). Locked pieces cannot move again and cannot be targeted or contested by the opponent.
+* **Target Zone Locking:** Once a piece enters any of the 5 Target Zone tiles on the opponent's back row, it becomes **locked** (`isLockedInTarget = true`). Locked pieces cannot move again and cannot be targeted or contested by the opponent.
 
 #### Objects 
 
